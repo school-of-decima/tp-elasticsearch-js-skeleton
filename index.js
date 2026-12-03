@@ -2,7 +2,7 @@ const {exit} = require('process');
 const colors = require('colors');
 const axios = require("axios");
 const {config} = require("dotenv");
-require('dotenv').config();
+require('dotenv').config({ quiet: true });
 
 
 function getClient() {
